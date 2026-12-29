@@ -1,3 +1,11 @@
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./.github/assets/banner-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./.github/assets/banner-light.svg" />
+    <img src="./.github/assets/banner-light.svg" alt="Chated — Local-First Paper-Slice Markdown Workspace" width="100%" />
+  </picture>
+</p>
+
 > [!IMPORTANT]
 > **Early MVP Development:** Chated is currently under active early development. Core architecture, local storage schemas, and workspace APIs are evolving rapidly.
 
