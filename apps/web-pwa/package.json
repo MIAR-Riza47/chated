@@ -25,7 +25,6 @@
     "@vitejs/devtools-rolldown": "catalog:",
     "@vitejs/devtools-vite": "catalog:",
     "@vitejs/plugin-react": "catalog:",
-    "globals": "catalog:",
     "typescript": "catalog:",
     "vite": "catalog:"
   }
