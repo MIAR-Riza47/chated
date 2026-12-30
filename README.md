@@ -22,8 +22,8 @@
 
 ## Visual & Technical Foundation (`v0.1.0`)
 
-* **Tactile Paper Physics (`perceptive-oklch`):** Built on a symmetric perceptual color engine with Light and Dark modes, subtle `2px` card elevation, and translucent `4px` frosted vellum overlays.
-* **100% Local-First Workspace:** Runs offline on Desktop (Tauri) and Web (PWA via Dexie.js + OPFS + MiniSearch) with instant local search, punch-hole tag filtering (`Custom` vs. `Common`), and zero mandatory cloud accounts.
+- **Tactile Paper Physics (`perceptive-oklch`):** Built on a symmetric perceptual color engine with Light and Dark modes, subtle `2px` card elevation, and translucent `4px` frosted vellum overlays.
+- **100% Local-First Workspace:** Runs offline on Desktop (Tauri) and Web (PWA via Dexie.js + OPFS + MiniSearch) with instant local search, punch-hole tag filtering (`Custom` vs. `Common`), and zero mandatory cloud accounts.
 
 ## Contributing & License
 

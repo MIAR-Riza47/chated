@@ -10,9 +10,9 @@ By signing this Agreement (including electronically via GitHub Pull Request veri
 
 ## 1. Definitions
 
-* **"You" (or "Your")** means the copyright owner or legal entity authorized by the copyright owner that is making this Agreement with the Maintainer.
-* **"Maintainer"** means the creator and primary copyright holder of Chated (**Miar-Riza47**), as well as any future legal entity, successor, or assignee to which ownership or management of the Project is transferred.
-* **"Contribution"** means any original work of authorship, including any modifications or additions to an existing work, that is intentionally submitted by You to the Maintainer for inclusion in, or documentation of, any of the products or repositories owned or managed by the Maintainer (the "Work").
+- **"You" (or "Your")** means the copyright owner or legal entity authorized by the copyright owner that is making this Agreement with the Maintainer.
+- **"Maintainer"** means the creator and primary copyright holder of Chated (**Miar-Riza47**), as well as any future legal entity, successor, or assignee to which ownership or management of the Project is transferred.
+- **"Contribution"** means any original work of authorship, including any modifications or additions to an existing work, that is intentionally submitted by You to the Maintainer for inclusion in, or documentation of, any of the products or repositories owned or managed by the Maintainer (the "Work").
 
 ---
 
@@ -31,6 +31,7 @@ Subject to the terms and conditions of this Agreement, You hereby grant to the M
 ## 4. Representations
 
 You represent that:
+
 1. You are legally entitled to grant the above licenses. If your employer(s) or educational institution has rights to intellectual property that you create that includes your Contributions, you represent that you have received permission to make Contributions on behalf of that employer or institution, or that your employer or institution has waived such rights for your Contributions to the Maintainer.
 2. Each of Your Contributions is Your original creation.
 3. Your Contribution submissions include complete details of any third-party license or other restriction (including, but not limited to, related patents and trademarks) of which you are personally aware and which are associated with any part of Your Contributions.
