@@ -1,24 +1,35 @@
 {
   "name": "chated",
   "version": "0.1.0",
+  "description": "Local-First Paper-Slice Markdown Workspace",
   "license": "AGPL-3.0-only",
   "author": "MIAR-Riza47",
-  "scripts": {
-    "build": "turbo run build",
-    "dev": "turbo run dev",
-    "check": "biome check .",
-    "check:fix": "biome check --write .",
-    "format": "biome format --write .",
-    "lint": "biome lint .",
-    "check-types": "turbo run check-types"
-  },
-  "devDependencies": {
-    "@biomejs/biome": "2.6.12",
-    "turbo": "^2.11.18",
-    "typescript": "7.1.2"
-  },
   "packageManager": "pnpm@11.25.0",
   "engines": {
     "node": ">=24"
+  },
+  "scripts": {
+    "dev": "turbo run dev",
+    "dev:web": "turbo run dev --filter=@chated/web-pwa",
+    "dev:desktop": "turbo run dev --filter=@chated/desktop",
+    "dev:mobile": "turbo run dev --filter=@chated/mobile",
+
+    "build": "turbo run build",
+    "build:web": "turbo run build --filter=@chated/web-pwa...",
+    "build:desktop": "turbo run build --filter=@chated/desktop...",
+    "build:mobile": "turbo run build --filter=@chated/mobile...",
+
+    "lint": "biome check .",
+    "lint:fix": "biome check --write .",
+    "typecheck": "turbo run typecheck",
+    "check": "pnpm lint && pnpm typecheck",
+
+    "test": "turbo run test",
+    "clean": "turbo run clean"
+  },
+  "devDependencies": {
+    "@biomejs/biome": "catalog:",
+    "turbo": "catalog:",
+    "typescript": "catalog:"
   }
 }
