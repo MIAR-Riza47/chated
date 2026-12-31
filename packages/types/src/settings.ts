@@ -5,3 +5,11 @@ export interface ChatedSettings {
   activeWorkspaceId: string
   preferences: Record<string, unknown>
 }
+
+export interface AppAnnouncement {
+  id: string
+  version: string
+  title: string
+  markdown: string
+  publishedAt: number
+}

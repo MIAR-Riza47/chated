@@ -2,10 +2,22 @@ export type NodeKind = 'thought' | 'note'
 
 export type TagScope = 'common' | 'custom'
 
-export type SemverBump = 'patch' | 'minor' | 'major'
+export type SemverBump = 'initial' | 'patch' | 'minor' | 'major'
 
 export type NodeCollectionView =
   'home' | 'inbox' | 'bookmarked' | 'archived' | 'deleted' | 'folder'
+
+export type SemanticAccentColor = 'red' | 'yellow' | 'green' | 'blue'
+
+export type NoticeBlockKind =
+  | 'note'
+  | 'tip'
+  | 'warning'
+  | 'danger'
+  | 'question'
+  | 'success'
+  | 'caution'
+  | 'important'
 
 export interface NodeTag {
   id: string
@@ -20,28 +32,6 @@ export interface NodeAttachment {
   url: string
   mimeType: string
   sizeBytes?: number
-}
-
-export interface ThoughtBubble {
-  id: string
-  thoughtId: string
-  heading?: string
-  markdown: string
-  attachments: NodeAttachment[]
-  isLoved: boolean
-  order: number
-  createdAt: number
-  updatedAt: number
-}
-
-export interface NoteVersion {
-  id: string
-  nodeId: string
-  semver: string
-  isDraft: boolean
-  markdown: string
-  contentHash: string
-  createdAt: number
 }
 
 export interface BaseNode {
@@ -74,3 +64,34 @@ export interface NoteNode extends BaseNode {
 }
 
 export type ChatedNode = ThoughtNode | NoteNode
+
+export interface FileSnippetDraft {
+  filename: string
+  extension: 'txt' | 'md'
+  content: string
+  sizeBytes: number
+  wordCount: number
+}
+
+export interface ThoughtBubble {
+  id: string
+  thoughtId: string
+  heading?: string
+  markdown: string
+  attachments: NodeAttachment[]
+  isLoved: boolean
+  order: number
+  createdAt: number
+  updatedAt: number
+}
+
+export interface NoteVersion {
+  id: string
+  nodeId: string
+  semver: string
+  bumpType: SemverBump
+  isDraft: boolean
+  markdown: string
+  contentHash: string
+  createdAt: number
+}
